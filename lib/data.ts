@@ -90,6 +90,7 @@ const EMAIL_EVENT: Record<string, string> = {
   em_mil_bday: "e_linda_bday",
   em_dentist: "e_emma_dentist",
   em_anderson: "e_anderson_meeting",
+  em_jake_championship: "e_jake_championship",
 };
 export function getEmailEventId(emailId: string): string | undefined {
   return EMAIL_EVENT[emailId];

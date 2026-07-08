@@ -1,16 +1,25 @@
 "use client";
 
+import { useEffect } from "react";
 import { useParams, useRouter } from "next/navigation";
 import { ChevronLeft } from "lucide-react";
 import { Avatar } from "@/components/ui/avatar";
 import { ExtractReveal } from "@/components/ExtractReveal";
 import { getEmail, emailTimestamp } from "@/lib/data";
+import { markEmailRead } from "@/lib/readState";
 
 // Email detail (PRD 5.3). Sender + subject, then the extract-reveal flow.
 export default function EmailDetailPage() {
   const router = useRouter();
   const { id } = useParams<{ id: string }>();
   const email = getEmail(id);
+
+  // Opening an email marks it read — its inbox row goes bold → normal and the
+  // unread count drops, like Gmail. (Effect before any early return: hook order
+  // must stay stable.)
+  useEffect(() => {
+    if (email) markEmailRead(email.id);
+  }, [email]);
 
   if (!email) {
     return (

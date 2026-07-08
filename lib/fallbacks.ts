@@ -159,6 +159,33 @@ export const EXTRACT_FALLBACKS: Record<string, ExtractResult> = {
       },
     ],
   },
+  em_jake_championship: {
+    events: [
+      {
+        title: "Jake's Little League Championship",
+        date: "2026-07-20T11:00:00",
+        location: "Memorial Ballpark",
+        attendees: ["p_jake"],
+        type: "personal",
+      },
+    ],
+    insights: [
+      {
+        personId: "p_jake",
+        insight:
+          "Jake's team made the championship. It's his first All-Star season as an 11-year-old shortstop, so this is a milestone game — bring the camera.",
+        source: "Coach Ramirez's email",
+      },
+    ],
+    actions: [
+      {
+        type: "prep",
+        description:
+          "Players arrive by 10:15 AM for warmups in home whites and cleats. There's a snack-and-drinks sign-up. Plan to be at Memorial Ballpark by 10:15.",
+        eventId: "e_jake_championship",
+      },
+    ],
+  },
   em_anderson: {
     events: [
       {

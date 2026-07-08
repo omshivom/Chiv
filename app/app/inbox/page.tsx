@@ -1,29 +1,29 @@
-import { ScreenHeader } from "@/components/ScreenHeader";
-import { EmailRow } from "@/components/EmailRow";
-import { Badge } from "@/components/ui/badge";
-import { emails } from "@/lib/data";
+import { InboxList } from "@/components/InboxList";
+import { daysUntil, emails, type Email } from "@/lib/data";
 
 // Inbox list (PRD 5.3). Mock emails; the field-trip email hosts the reveal.
 // Sorted newest-first so work and family mail interleave chronologically — one
 // stream, no separate work section (single-graph principle).
-export default function InboxPage() {
-  const unread = emails.filter((e) => e.unread).length;
-  const sorted = [...emails].sort(
-    (a, b) =>
-      new Date(b.timestamp).getTime() - new Date(a.timestamp).getTime(),
-  );
+//
+// The list splits into two groups: recent mail (within the last 14 days of
+// DEMO_TODAY) and an "Older" archive below a muted divider. The archive holds
+// the read emails that Home insights cite (Sarah's Kindle note, Dad's bourbon
+// idea, etc.) so "Why this suggestion?" sources resolve to something findable.
+//
+// The split and sort are server-side (timestamp-only); InboxList overlays
+// client-side read state (opened → normal weight, count decrements).
+const RECENT_WINDOW_DAYS = 14;
 
-  return (
-    <div>
-      <ScreenHeader
-        title="Inbox"
-        right={<Badge tone="gold">{unread} unread</Badge>}
-      />
-      <div className="mt-6">
-        {sorted.map((email) => (
-          <EmailRow key={email.id} email={email} />
-        ))}
-      </div>
-    </div>
-  );
+const byNewest = (a: Email, b: Email) =>
+  new Date(b.timestamp).getTime() - new Date(a.timestamp).getTime();
+
+export default function InboxPage() {
+  const recent = emails
+    .filter((e) => daysUntil(e.timestamp) > -RECENT_WINDOW_DAYS)
+    .sort(byNewest);
+  const older = emails
+    .filter((e) => daysUntil(e.timestamp) <= -RECENT_WINDOW_DAYS)
+    .sort(byNewest);
+
+  return <InboxList recent={recent} older={older} />;
 }

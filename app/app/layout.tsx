@@ -1,4 +1,5 @@
 import { BottomNav } from "@/components/BottomNav";
+import { DemoResetButton } from "@/components/DemoResetButton";
 import { ToastProvider } from "@/components/ui/toast";
 
 // Authed app shell: content area + fixed 5-tab bottom nav. Chat opens as a
@@ -11,6 +12,7 @@ export default function AppLayout({
   return (
     <ToastProvider>
       <div className="min-h-screen pb-24">{children}</div>
+      <DemoResetButton />
       <BottomNav />
     </ToastProvider>
   );

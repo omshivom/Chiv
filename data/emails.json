@@ -70,5 +70,65 @@
     "unread": true,
     "relatedPersonId": "david-anderson",
     "body": "Hi Josh,\n\nJust confirming our meeting this Thursday, July 9 at 2:00 PM at the Anderson RV Group location here in Sacramento (4500 Auburn Blvd).\n\nWe'd like to spend most of the time on our rental division — we're looking to expand the fleet by 8–10 Class-C units and want to talk through pricing, lead times, and what a phased delivery could look like.\n\nI'll be bringing our operations manager, Sarah Kim, so we can get into the logistics on our end.\n\nLooking forward to it.\n\nBest,\nDavid Anderson\nGeneral Manager, Anderson RV Group"
+  },
+  {
+    "id": "em_jake_championship",
+    "sender": { "name": "Coach Ramirez", "email": "coach.ramirez@riversidell.org" },
+    "senderInitials": "CR",
+    "senderColor": "#4C7A34",
+    "subject": "Championship Day — Sunday July 20, 11 AM at Memorial Ballpark",
+    "snippet": "It's official — we're in the championship! Sunday, July 20 at 11 AM, Memorial Ballpark...",
+    "timestamp": "2026-07-03T16:30:00",
+    "unread": true,
+    "relatedPersonId": "p_jake",
+    "body": "Hi Brevick family,\n\nIt's official — the Riverside Raptors are in the championship game! Sunday, July 20 at 11:00 AM at Memorial Ballpark.\n\nWhat a season. I want to give a special shout-out to our first-year All-Stars — Jake among them. Making the All-Star team as an 11-year-old shortstop is no small thing, and he's earned this moment on the biggest stage we play on all year.\n\nA few logistics for the day:\n• Players arrive by 10:15 AM for warmups\n• Home whites, hats, and cleats\n• We'll have a snack-and-drinks sign-up going around\n\nBring the whole family and make some noise — these kids have worked hard for this. Let's send them out there feeling like champions.\n\nSee you Sunday,\nCoach Ramirez\nRiverside Little League"
+  },
+  {
+    "id": "em_sarah_kindle",
+    "sender": { "name": "Sarah Brevick", "email": "sarah.brevick@gmail.com" },
+    "senderInitials": "SB",
+    "senderColor": "#B4654A",
+    "subject": "Random thought — Kindle for my commute?",
+    "snippet": "I keep forgetting my book on the way to the train. Been eyeing the Kindle Paperwhite...",
+    "timestamp": "2026-03-14T09:22:00",
+    "unread": false,
+    "relatedPersonId": "p_sarah",
+    "body": "Hey love,\n\nRandom thought on the train this morning — I keep forgetting my book at home, and then I'm just staring out the window for 40 minutes. I think I'd actually love a Kindle Paperwhite. Something small I can toss in my bag and never think about again.\n\nNot asking for anything, just putting it out into the universe. :)\n\nxo Sarah"
+  },
+  {
+    "id": "em_sarah_marathon",
+    "sender": { "name": "Sarah Brevick", "email": "sarah.brevick@gmail.com" },
+    "senderInitials": "SB",
+    "senderColor": "#B4654A",
+    "subject": "I signed up!",
+    "snippet": "Okay, I did it — I registered for the October half-marathon. No backing out now...",
+    "timestamp": "2026-06-02T18:45:00",
+    "unread": false,
+    "relatedPersonId": "p_sarah",
+    "body": "Okay, I finally did it — I registered for the half-marathon in October! No backing out now.\n\nWhich means my weekends are about to get very early. I'm starting long runs on Saturday and Sunday mornings this summer to build up mileage, so don't be alarmed when I'm gone before you and the kids are awake.\n\nProud of me? :)\n\nxo Sarah"
+  },
+  {
+    "id": "em_dad_bourbon",
+    "sender": { "name": "Robert Brevick", "email": "robert@brevickmail.com" },
+    "senderInitials": "RB",
+    "senderColor": "#3B5570",
+    "subject": "Dinner Sunday — and something I've been thinking about",
+    "snippet": "We're all set for Sunday, 5:30. P.S. — I've had a proper bourbon tasting on my mind lately...",
+    "timestamp": "2026-05-30T14:10:00",
+    "unread": false,
+    "relatedPersonId": "p_robert",
+    "body": "Josh,\n\nWe're all set for dinner this Sunday — come by around 5:30 and bring the kids hungry, your mother's making the pot roast.\n\nP.S. Something I've been thinking about: I've never done a proper bourbon tasting, the kind where someone who actually knows walks you through it. Might be a fun thing to do sometime — maybe for my birthday, maybe just because. No rush, just planting the seed.\n\nSee you Sunday.\n\nDad"
+  },
+  {
+    "id": "em_dad_tahoe",
+    "sender": { "name": "Robert Brevick", "email": "robert@brevickmail.com" },
+    "senderInitials": "RB",
+    "senderColor": "#3B5570",
+    "subject": "Tahoe fishing — August",
+    "snippet": "Planning a few days up at Lake Tahoe in August for some fishing. Want you and Jake to come...",
+    "timestamp": "2026-06-22T11:30:00",
+    "unread": false,
+    "relatedPersonId": "p_robert",
+    "body": "Josh,\n\nI'm planning a fishing trip up to Lake Tahoe in August — a few days on the water, early mornings, the whole thing. The lake trout should be running by then.\n\nI'd love for you and Jake to come along. He's about the right age now to really get into it, and it'd be good to have three generations out there. Let me know which week works and I'll book the cabin.\n\nDad"
   }
 ]
