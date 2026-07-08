@@ -1,0 +1,74 @@
+[
+  {
+    "id": "em_fieldtrip",
+    "sender": { "name": "Lincoln Elementary", "email": "office@lincoln-elementary.edu" },
+    "senderInitials": "LE",
+    "senderColor": "#2F6F6B",
+    "subject": "Permission Slip: 4th Grade Zoo Field Trip",
+    "snippet": "Dear parents, Mrs. Alvarez's class will visit the City Zoo on Tuesday, July 14...",
+    "timestamp": "2026-07-05T14:12:00",
+    "unread": true,
+    "relatedPersonId": "p_jake",
+    "body": "Dear Brevick family,\n\nMrs. Alvarez's 4th grade class will be visiting the City Zoo on Tuesday, July 14. The bus departs Lincoln Elementary at 8:30 AM and returns by 3:00 PM.\n\nPlease make sure Jake brings:\n• A water bottle (no glass)\n• Sunscreen, applied before arrival\n• Closed-toe walking shoes\n• $15 for lunch at the zoo cafe\n\nThe forecast for that day is sunny and 78°F. Please sign and return the attached permission slip by Friday, July 11.\n\nThank you,\nLincoln Elementary Office"
+  },
+  {
+    "id": "em_wedding",
+    "sender": { "name": "Dan & Priya", "email": "danandpriya@ourwedding.com" },
+    "senderInitials": "DP",
+    "senderColor": "#B4654A",
+    "subject": "You're invited! Dan & Priya's Wedding — July 26",
+    "snippet": "We can't wait to celebrate with you at The Grand Vineyard Estate...",
+    "timestamp": "2026-07-04T10:40:00",
+    "unread": true,
+    "relatedPersonId": null,
+    "body": "Hi Josh & Sarah,\n\nWe're so excited to invite you to our wedding on Saturday, July 26 at The Grand Vineyard Estate. Ceremony begins at 4:00 PM, reception to follow.\n\nDress code is garden formal. We've set up a registry at Crate & Barrel if you'd like to give a gift — no obligation, your presence is the present!\n\nPlease RSVP by July 15.\n\nWith love,\nDan & Priya"
+  },
+  {
+    "id": "em_mil_bday",
+    "sender": { "name": "Sarah Brevick", "email": "sarah.brevick@gmail.com" },
+    "senderInitials": "SB",
+    "senderColor": "#B4654A",
+    "subject": "Mom's 65th is coming up",
+    "snippet": "Hey — don't forget my mom's birthday is July 25. She's turning 65...",
+    "timestamp": "2026-07-02T19:05:00",
+    "unread": true,
+    "relatedPersonId": "p_linda",
+    "body": "Hey love,\n\nJust a reminder that my mom's birthday is July 25 — she's turning 65, so it's a big one. Please, no perfume this year (the scent thing), and you know she'd love anything for the garden. She's been obsessed with her orchids lately.\n\nMaybe we do a small family dinner? Let me know what you think.\n\nxo Sarah"
+  },
+  {
+    "id": "em_amazon",
+    "sender": { "name": "Amazon.com", "email": "auto-confirm@amazon.com" },
+    "senderInitials": "AZ",
+    "senderColor": "#C08A2E",
+    "subject": "Your order has shipped: Rawlings Baseball Glove",
+    "snippet": "Arriving Wednesday, July 8. Your package is on the way...",
+    "timestamp": "2026-07-01T08:22:00",
+    "unread": true,
+    "relatedPersonId": "p_jake",
+    "body": "Hello Josh,\n\nYour recent order has shipped and is arriving Wednesday, July 8.\n\nOrder #114-2938471-0092\n• Rawlings Youth Baseball Glove, 11.5\" — $54.99\n\nTrack your package in the Amazon app. Thanks for shopping with us!"
+  },
+  {
+    "id": "em_dentist",
+    "sender": { "name": "Bright Smiles Pediatric Dental", "email": "reminders@brightsmiles.com" },
+    "senderInitials": "BS",
+    "senderColor": "#7A5C9E",
+    "subject": "Appointment Reminder: Emma — July 9, 10:00 AM",
+    "snippet": "This is a reminder of Emma's routine cleaning on Thursday, July 9...",
+    "timestamp": "2026-06-30T09:00:00",
+    "unread": true,
+    "relatedPersonId": "p_emma",
+    "body": "Hi Brevick family,\n\nThis is a friendly reminder that Emma has a routine cleaning scheduled for Thursday, July 9 at 10:00 AM with Dr. Patel.\n\nPlease arrive 10 minutes early to update any paperwork. If you need to reschedule, reply to this email or call our office.\n\nSee you soon,\nBright Smiles Pediatric Dental"
+  },
+  {
+    "id": "em_anderson",
+    "sender": { "name": "David Anderson", "email": "danderson@andersonrv.com" },
+    "senderInitials": "DA",
+    "senderColor": "#A65D57",
+    "subject": "Confirming our meeting Thursday",
+    "snippet": "Looking forward to Thursday at 2 PM at our Sacramento location. Wanted to flag what we'd like to cover...",
+    "timestamp": "2026-07-06T07:15:00",
+    "unread": true,
+    "relatedPersonId": "david-anderson",
+    "body": "Hi Josh,\n\nJust confirming our meeting this Thursday, July 9 at 2:00 PM at the Anderson RV Group location here in Sacramento (4500 Auburn Blvd).\n\nWe'd like to spend most of the time on our rental division — we're looking to expand the fleet by 8–10 Class-C units and want to talk through pricing, lead times, and what a phased delivery could look like.\n\nI'll be bringing our operations manager, Sarah Kim, so we can get into the logistics on our end.\n\nLooking forward to it.\n\nBest,\nDavid Anderson\nGeneral Manager, Anderson RV Group"
+  }
+]

@@ -1,0 +1,196 @@
+[
+  {
+    "id": "p_sarah",
+    "name": "Sarah Brevick",
+    "relationship": "spouse",
+    "relationshipLabel": "Wife",
+    "avatarColor": "#B4654A",
+    "initials": "SB",
+    "importantDates": [
+      { "label": "Birthday", "date": "2026-07-18" },
+      { "label": "Anniversary", "date": "2026-06-08" }
+    ],
+    "preferences": [
+      "Reading — wants the Kindle Paperwhite",
+      "Hiking & the outdoors",
+      "Spa days to unwind",
+      "Oat milk lattes",
+      "Dislikes surprise parties"
+    ],
+    "giftHistory": [
+      { "date": "2025-07-18", "item": "Spa day gift card", "occasion": "Birthday", "reaction": "positive" },
+      { "date": "2025-12-25", "item": "Patagonia hiking jacket", "occasion": "Christmas", "reaction": "positive" }
+    ],
+    "recentContext": [
+      { "text": "In her email on March 14 she mentioned wanting the Kindle Paperwhite for her commute.", "source": "From email • Mar 14" },
+      { "text": "Training for a half-marathon this fall — early morning long runs on weekends.", "source": "From conversation • Jun 2" }
+    ]
+  },
+  {
+    "id": "p_jake",
+    "name": "Jake Brevick",
+    "relationship": "child",
+    "relationshipLabel": "Son, age 11",
+    "avatarColor": "#2F6F6B",
+    "initials": "JB",
+    "importantDates": [
+      { "label": "Birthday", "date": "2026-09-03" },
+      { "label": "Little League Championship", "date": "2026-07-20" }
+    ],
+    "preferences": [
+      "Baseball — shortstop in Little League",
+      "Minecraft & Pokémon cards",
+      "Collects baseball caps",
+      "Will not eat broccoli"
+    ],
+    "giftHistory": [
+      { "date": "2025-09-03", "item": "Rawlings baseball glove", "occasion": "Birthday", "reaction": "positive" },
+      { "date": "2025-12-25", "item": "Nintendo Switch game", "occasion": "Christmas", "reaction": "neutral" }
+    ],
+    "recentContext": [
+      { "text": "Zoo field trip on July 14 — the permission slip lists sunscreen, a water bottle, and $15 for lunch.", "source": "From email • Jul 5" },
+      { "text": "Made the All-Star team this season — first time.", "source": "From conversation • Jun 20" }
+    ]
+  },
+  {
+    "id": "p_emma",
+    "name": "Emma Brevick",
+    "relationship": "child",
+    "relationshipLabel": "Daughter, age 8",
+    "avatarColor": "#7A5C9E",
+    "initials": "EB",
+    "importantDates": [
+      { "label": "Birthday", "date": "2026-10-12" },
+      { "label": "Dance Recital", "date": "2026-07-22" }
+    ],
+    "preferences": [
+      "Ballet & jazz dance",
+      "Drawing and painting",
+      "Loves the color purple",
+      "Allergic to peanuts"
+    ],
+    "giftHistory": [
+      { "date": "2025-10-12", "item": "Ballet shoes & tutu", "occasion": "Birthday", "reaction": "positive" },
+      { "date": "2025-12-25", "item": "Deluxe art set", "occasion": "Christmas", "reaction": "positive" }
+    ],
+    "recentContext": [
+      { "text": "Routine dentist cleaning on July 9.", "source": "From email • Jul 3" },
+      { "text": "Has her first-ever solo in the summer dance recital.", "source": "From conversation • Jun 28" }
+    ]
+  },
+  {
+    "id": "p_liam",
+    "name": "Liam Brevick",
+    "relationship": "child",
+    "relationshipLabel": "Son, age 6",
+    "avatarColor": "#C08A2E",
+    "initials": "LB",
+    "importantDates": [
+      { "label": "Birthday", "date": "2026-11-20" },
+      { "label": "Soccer Game", "date": "2026-07-11" }
+    ],
+    "preferences": [
+      "Soccer — U7 league, Saturday games",
+      "Dinosaurs",
+      "Watches Bluey on repeat",
+      "Picky eater — loves mac & cheese"
+    ],
+    "giftHistory": [
+      { "date": "2025-11-20", "item": "Soccer cleats", "occasion": "Birthday", "reaction": "positive" },
+      { "date": "2025-12-25", "item": "Dinosaur Lego set", "occasion": "Christmas", "reaction": "positive" }
+    ],
+    "recentContext": [
+      { "text": "First season of organized soccer — games Saturday mornings.", "source": "From conversation • Jun 15" },
+      { "text": "Just learned to ride his bike without training wheels.", "source": "From conversation • Jul 1" }
+    ]
+  },
+  {
+    "id": "p_robert",
+    "name": "Robert Brevick",
+    "relationship": "parent",
+    "relationshipLabel": "Dad",
+    "avatarColor": "#3B5570",
+    "initials": "RB",
+    "importantDates": [
+      { "label": "Birthday", "date": "2026-07-29" },
+      { "label": "Father's Day", "date": "2027-06-20" }
+    ],
+    "preferences": [
+      "Bourbon — Woodford Reserve is his go-to",
+      "Fishing",
+      "Classic rock (Springsteen)",
+      "Grilling on weekends"
+    ],
+    "giftHistory": [
+      { "date": "2025-07-29", "item": "Yeti cooler", "occasion": "Birthday", "reaction": "positive" },
+      { "date": "2025-06-15", "item": "Fishing tackle box", "occasion": "Father's Day", "reaction": "positive" }
+    ],
+    "recentContext": [
+      { "text": "Mentioned he'd love to try a proper bourbon tasting experience.", "source": "From conversation • May 30" },
+      { "text": "Planning a fishing trip to Lake Tahoe in August.", "source": "From conversation • Jun 22" }
+    ]
+  },
+  {
+    "id": "p_linda",
+    "name": "Linda Marsh",
+    "relationship": "parent",
+    "relationshipLabel": "Mother-in-law",
+    "avatarColor": "#8A6D3B",
+    "initials": "LM",
+    "importantDates": [
+      { "label": "Birthday", "date": "2026-07-25" },
+      { "label": "Anniversary", "date": "2027-04-18" }
+    ],
+    "preferences": [
+      "Gardening — especially orchids",
+      "No perfume — very sensitive to scent",
+      "Crossword puzzles",
+      "Earl Grey tea"
+    ],
+    "giftHistory": [
+      { "date": "2025-07-25", "item": "Orchid potting kit", "occasion": "Birthday", "reaction": "positive" },
+      { "date": "2025-05-11", "item": "Tea sampler", "occasion": "Mother's Day", "reaction": "neutral" }
+    ],
+    "recentContext": [
+      { "text": "Birthday is July 25 — she's turning 65.", "source": "From email • Jul 2" },
+      { "text": "Recently took up watercolor painting.", "source": "From conversation • Jun 10" }
+    ]
+  },
+  {
+    "id": "mike-torres",
+    "name": "Mike Torres",
+    "relationship": "colleague",
+    "relationshipLabel": "VP Sales, reports to me",
+    "avatarColor": "#4C6B8A",
+    "initials": "MT",
+    "importantDates": [
+      { "label": "Work Anniversary", "date": "2026-08-14" }
+    ],
+    "preferences": ["Bourbon", "College football", "Direct communication"],
+    "giftHistory": [],
+    "recentContext": [
+      { "text": "Led the Q2 pipeline review.", "source": "From meeting • Jun 24" },
+      { "text": "Mentioned wanting more autonomy on regional accounts.", "source": "From meeting • Jun 24" }
+    ]
+  },
+  {
+    "id": "david-anderson",
+    "name": "David Anderson",
+    "relationship": "client",
+    "relationshipLabel": "GM, Anderson RV Group",
+    "avatarColor": "#A65D57",
+    "initials": "DA",
+    "importantDates": [],
+    "preferences": [
+      "Fleet expansion focus",
+      "Prefers morning meetings",
+      "Coffee not lunch meetings"
+    ],
+    "giftHistory": [],
+    "recentContext": [
+      { "text": "Last order: 3 Class-A motorhomes Q1.", "source": "From email • Mar 18" },
+      { "text": "Currently exploring rental division expansion.", "source": "From meeting • Jun 26" },
+      { "text": "8-10 Class-C units under discussion.", "source": "From email • Jul 6" }
+    ]
+  }
+]

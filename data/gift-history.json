@@ -1,0 +1,14 @@
+[
+  { "personId": "p_sarah", "date": "2025-07-18", "item": "Spa day gift card", "occasion": "Birthday", "reaction": "positive" },
+  { "personId": "p_sarah", "date": "2025-12-25", "item": "Patagonia hiking jacket", "occasion": "Christmas", "reaction": "positive" },
+  { "personId": "p_jake", "date": "2025-09-03", "item": "Rawlings baseball glove", "occasion": "Birthday", "reaction": "positive" },
+  { "personId": "p_jake", "date": "2025-12-25", "item": "Nintendo Switch game", "occasion": "Christmas", "reaction": "neutral" },
+  { "personId": "p_emma", "date": "2025-10-12", "item": "Ballet shoes & tutu", "occasion": "Birthday", "reaction": "positive" },
+  { "personId": "p_emma", "date": "2025-12-25", "item": "Deluxe art set", "occasion": "Christmas", "reaction": "positive" },
+  { "personId": "p_liam", "date": "2025-11-20", "item": "Soccer cleats", "occasion": "Birthday", "reaction": "positive" },
+  { "personId": "p_liam", "date": "2025-12-25", "item": "Dinosaur Lego set", "occasion": "Christmas", "reaction": "positive" },
+  { "personId": "p_robert", "date": "2025-07-29", "item": "Yeti cooler", "occasion": "Birthday", "reaction": "positive" },
+  { "personId": "p_robert", "date": "2025-06-15", "item": "Fishing tackle box", "occasion": "Father's Day", "reaction": "positive" },
+  { "personId": "p_linda", "date": "2025-07-25", "item": "Orchid potting kit", "occasion": "Birthday", "reaction": "positive" },
+  { "personId": "p_linda", "date": "2025-05-11", "item": "Tea sampler", "occasion": "Mother's Day", "reaction": "neutral" }
+]

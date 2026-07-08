@@ -1,0 +1,25 @@
+{
+  "name": "Josh Brevick",
+  "firstName": "Josh",
+  "email": "josh@brevickrv.com",
+  "initials": "JB",
+  "avatarColor": "#0A1628",
+  "memberSince": "March 2026",
+  "role": "Runs the sales team at Brevick RV",
+  "subscription": {
+    "plan": "Chiv Pro",
+    "price": "$12/month",
+    "status": "Active"
+  },
+  "connectedAccounts": [
+    { "id": "gmail", "name": "Gmail", "connected": true, "lastSynced": "4 minutes ago" },
+    { "id": "gcal", "name": "Google Calendar", "connected": true, "lastSynced": "4 minutes ago" },
+    { "id": "outlook", "name": "Outlook", "connected": false, "lastSynced": null },
+    { "id": "icloud", "name": "iCloud Calendar", "connected": false, "lastSynced": null }
+  ],
+  "notifications": [
+    { "id": "proactive", "label": "Proactive suggestions", "enabled": true },
+    { "id": "reminders", "label": "Event reminders", "enabled": true },
+    { "id": "digest", "label": "Weekly digest", "enabled": false }
+  ]
+}

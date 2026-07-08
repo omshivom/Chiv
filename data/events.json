@@ -1,0 +1,90 @@
+[
+  {
+    "id": "e_emma_dentist",
+    "title": "Emma's Dentist Appointment",
+    "date": "2026-07-09T10:00:00",
+    "location": "Bright Smiles Pediatric Dental",
+    "type": "medical",
+    "attendees": ["p_emma"]
+  },
+  {
+    "id": "e_liam_soccer",
+    "title": "Liam's Soccer Game",
+    "date": "2026-07-11T09:00:00",
+    "location": "Riverside Park, Field 3",
+    "type": "personal",
+    "attendees": ["p_liam"]
+  },
+  {
+    "id": "e_jake_fieldtrip",
+    "title": "Jake's Zoo Field Trip",
+    "date": "2026-07-14T08:30:00",
+    "location": "City Zoo",
+    "type": "school",
+    "attendees": ["p_jake"]
+  },
+  {
+    "id": "e_sarah_bday",
+    "title": "Sarah's Birthday",
+    "date": "2026-07-18T00:00:00",
+    "location": null,
+    "type": "family",
+    "attendees": ["p_sarah"]
+  },
+  {
+    "id": "e_family_dinner",
+    "title": "Family Dinner at Grandpa's",
+    "date": "2026-07-19T17:30:00",
+    "location": "Robert's house",
+    "type": "family",
+    "attendees": ["p_robert", "p_sarah", "p_jake", "p_emma", "p_liam"]
+  },
+  {
+    "id": "e_jake_championship",
+    "title": "Jake's Little League Championship",
+    "date": "2026-07-20T11:00:00",
+    "location": "Memorial Ballpark",
+    "type": "personal",
+    "attendees": ["p_jake"]
+  },
+  {
+    "id": "e_emma_recital",
+    "title": "Emma's Dance Recital",
+    "date": "2026-07-22T18:00:00",
+    "location": "Lincoln Arts Center",
+    "type": "personal",
+    "attendees": ["p_emma"]
+  },
+  {
+    "id": "e_linda_bday",
+    "title": "Linda's 65th Birthday",
+    "date": "2026-07-25T00:00:00",
+    "location": null,
+    "type": "family",
+    "attendees": ["p_linda"]
+  },
+  {
+    "id": "e_wedding",
+    "title": "Dan & Priya's Wedding",
+    "date": "2026-07-26T16:00:00",
+    "location": "The Grand Vineyard Estate",
+    "type": "personal",
+    "attendees": []
+  },
+  {
+    "id": "e_dad_bday",
+    "title": "Dad's Birthday",
+    "date": "2026-07-29T00:00:00",
+    "location": null,
+    "type": "family",
+    "attendees": ["p_robert"]
+  },
+  {
+    "id": "e_anderson_meeting",
+    "title": "Meeting with Anderson RV Group",
+    "date": "2026-07-09T14:00:00",
+    "location": "Anderson RV Group, 4500 Auburn Blvd, Sacramento",
+    "type": "work",
+    "attendees": ["david-anderson"]
+  }
+]
